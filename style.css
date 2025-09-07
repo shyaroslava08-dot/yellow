@@ -1,0 +1,64 @@
+body {background-color: #B0C6FF;
+font-family: Inter, sans-serif;}
+
+div {background-color: white;
+width: 255px;
+height: 327px;
+border: 3px solid black;
+top: 137px;
+left: 62px;
+padding-left: 50px;
+margin-left: 50px;
+}
+.title {
+ 
+    font: Inter;
+    font-weight: 700;
+    font-style: Bold;
+    size: 12px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    padding: 30px;
+    margin: 81.09;
+}
+.description {
+    font-family: Inter;
+font-weight: 400;
+font-style: Regular;
+font-size: 12px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+padding-right: 30px;
+}
+.button {
+ 
+font-weight: 700;
+font-family: Inter, sans-serif;
+font-size: 12px;
+background-color: #5C78FF;
+  color: white;
+  width: 170px;
+  padding: 15px 5px 15px 5px;
+}
+
+
+img{
+    width: 148.31px;
+    height: 141px;
+    top: 160px;
+    left: 115.35px;
+     
+}
+.All { color: white;
+ font-family: Inter;
+font-weight: 700;
+font-style: Bold;
+font-size: 48px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+
+}
+
